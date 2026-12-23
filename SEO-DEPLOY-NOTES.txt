@@ -1,0 +1,12 @@
+F40ST ESPORTS SEO deployment notes
+
+1. Deploy every file in this folder to the Vercel project root.
+2. Ensure https://www.f4ost-esports.cv/ is the primary domain in Vercel. Redirect the non-www domain to www (or change canonical/metadata consistently if you prefer non-www).
+3. The social preview image is /og-image.jpg (1200x630).
+4. After deployment, test https://www.f4ost-esports.cv/og-image.jpg and https://www.f4ost-esports.cv/robots.txt and https://www.f4ost-esports.cv/sitemap.xml in a browser.
+5. Add https://www.f4ost-esports.cv/ to Google Search Console, verify ownership, and submit https://www.f4ost-esports.cv/sitemap.xml.
+6. Request indexing for the homepage. Ranking is not guaranteed; it depends on competition, useful content, links, and time.
+7. WhatsApp/Telegram may cache old previews. Use the platform's link debugger/cache refresh where available, or wait for its cache to expire.
+
+Preserved: app.js, admin.js, style.css, track.js, README-F40ST.txt. No API/backend or tournament logic was changed.
+Note: the uploaded set did not include the existing assets/ directory (such as assets/q.png and assets/favicon.png). Keep your original assets folder in the Vercel project when replacing these files.
